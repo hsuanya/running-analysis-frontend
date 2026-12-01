@@ -22,7 +22,7 @@ String getRoomJoinUrl(String roomId) {
     }
     return '$origin$path/record?roomId=$roomId';
   } else {
-    return 'https://172.16.51.56/record?roomId=$roomId';
+    return 'https://129.215.193.4/record?roomId=$roomId';
   }
 }
 

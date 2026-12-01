@@ -29,7 +29,7 @@ String getSessionShareUrl(String runSessionId) {
     }
     return '$origin$path/upload?runSessionId=$runSessionId';
   } else {
-    return 'https://172.16.51.56/upload?runSessionId=$runSessionId';
+    return 'https://129.215.193.4/upload?runSessionId=$runSessionId';
   }
 }
 
